@@ -2,9 +2,7 @@
 
 The **Xcode CLI Tools** are a _much smaller download_ and provides the core CLI tools that are leveraged for all other development on the Mac platform.
 
-## Installing the Xcode CLI Tools
-
-### :star: Recommended approach
+## :star: Recommended approach
 
 <div><img src="images/xcode-cli@2x.png" alt="Xcode icon" width="55"></div>
 
@@ -20,7 +18,7 @@ If you receive the following message…
 
 …this means that the Xcode CLI tools are already installed.
 
-### Alternative approach
+## Alternative approach
 
 <div><img src="images/xcode@2x.png" alt="Xcode icon" width="55"></div>
 

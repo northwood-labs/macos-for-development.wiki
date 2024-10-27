@@ -1,9 +1,48 @@
-**macOS** is the name of the operating system which runs on Mac computers.
+**macOS** is the name of the operating system which runs on Mac computers. Before it was called _macOS_, it was called **OS X** (2011–2016), and before that, it was called **Mac OS X** (2000–2011).
 
-> [!IMPORTANT]
-> Generally speaking, macOS versions are supported for 3 major releases, after which they stop receiving patches for security vulnerabilities. Although people on the internet may suggest otherwise, new security vulnerabilities are discovered every single day in software across the world. It is **important** to keep ALL software on versions which receive support from the company that makes it. In the case of macOS, this is Apple.
+The current release is **macOS 15 “Sequoia”**.
 
-[This is a list of all macOS versions](https://gist.github.com/skyzyx/225b59847be31b39d3d19c3a1c006862) since the initial release of **Mac OS X** (as it was called then) in 2001.
+## Checking your macOS version and installing updates
 
-## Launching Terminal
+1. Open your terminal by searching for it in _Spotlight_.
 
+    <div><img src="images/terminal@2x.png" alt="Terminal icon" width="55"></div>
+
+### Checking your macOS version
+
+1. Run the `sw_vers` command.
+
+    ```bash
+    $ sw_vers
+    ProductName:		macOS
+    ProductVersion:		15.2
+    BuildVersion:		24C5057p
+    ```
+
+    This is the output of **my** command; yours may be different. If there is a _letter_ at the end of `BuildVersion`, it means you're running a _Developer Beta_ or _Public Beta_.
+
+1. Alternatively, you can use the user interface.
+
+    1. In the upper left-hand corner is the Apple menu ().
+    1.  → _About This Mac_
+
+        <div><img src="images/about-this-mac@2x.png" alt="Terminal icon" width="25%"></div>
+
+## Installing updates
+
+1. Run the `softwareupdate` command to see if there are any macOS updates to install.
+
+    ```bash
+    $ softwareupdate -l
+    Software Update Tool
+
+    Finding available software
+    No new software available.
+    ```
+
+1. Alternatively, you can use the user interface.
+
+    1. In the upper left-hand corner is the Apple menu ().
+    1.  → _System Settings…_
+    1. Once _System Settings_ is open, navigate to _General_ → _Software Update_.
+    1. Install the updates which are available.

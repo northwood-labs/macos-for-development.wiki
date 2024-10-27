@@ -34,8 +34,11 @@ Hello world!
 1. [[ Updating macOS ]]
 1. [[ Installing the Xcode CLI Tools ]]
 1. [[ Installing Homebrew ]]
+
+## Extra customizations
+
 1. [[ Choosing a Terminal ]] (intermediate)
-1. [[ Choosing a Shell ]] (intermediate/advanced)
+1. [[ Choosing a Shell ]] (advanced)
 
 ## Languages
 

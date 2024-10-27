@@ -33,11 +33,11 @@ The current release is **macOS 15 “Sequoia”**.
 1. Run the `softwareupdate` command to see if there are any macOS updates to install.
 
     ```bash
-    $ softwareupdate -l
+    $ softwareupdate -l -i -a
     Software Update Tool
 
     Finding available software
-    No new software available.
+    No updates are available.
     ```
 
 1. Alternatively, you can use the user interface.

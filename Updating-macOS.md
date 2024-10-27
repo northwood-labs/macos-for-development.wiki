@@ -2,13 +2,11 @@
 
 The current release is **macOS 15 “Sequoia”**.
 
-## Checking your macOS version and installing updates
+## Checking your macOS version
 
 1. Open your terminal by searching for it in _Spotlight_.
 
     <div><img src="images/terminal@2x.png" alt="Terminal icon" width="55"></div>
-
-### Checking your macOS version
 
 1. Run the `sw_vers` command.
 
@@ -29,6 +27,10 @@ The current release is **macOS 15 “Sequoia”**.
         <div><img src="images/about-this-mac@2x.png" alt="Terminal icon" width="25%"></div>
 
 ## Installing updates
+
+1. Open your terminal by searching for it in _Spotlight_.
+
+    <div><img src="images/terminal@2x.png" alt="Terminal icon" width="55"></div>
 
 1. Run the `softwareupdate` command to see if there are any macOS updates to install.
 

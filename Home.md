@@ -31,25 +31,42 @@ Hello world!
 
 ## Brand new to this?
 
+Every Mac-based developer should have these installed, full-stop. If you have an alternative setup, you should know how to translate instructions from the below list to whatever your custom setup is.
+
 1. [[ Updating macOS ]]
 1. [[ Installing the Xcode CLI Tools ]]
 1. [[ Installing Homebrew ]]
 
 ## Extra customizations
 
+If the default choices aren't a good fit, you can make adjustments.
+
 1. [[ Choosing a Terminal ]] (intermediate)
 1. [[ Choosing a Shell ]] (advanced)
 
 ## Languages
 
-1. [[ JavaScript/TypeScript ]]
-1. [[ Ruby ]]
-1. [[ Python ]]
-1. [[ Go ]]
-1. [[ Rust ]]
-1. [[ PHP ]]
-1. [[ Swift ]]
-1. [[ .NET ]]
+* [[ JavaScript/TypeScript ]]
+* [[ Ruby ]]
+* [[ Python ]]
+* [[ Go ]]
+* [[ Rust ]]
+* [[ PHP ]]
+* [[ Swift ]]
+* [[ .NET ]]
+
+## Other
+
+* [[ 1Password ]]
+* [[ Amazon Corretto ]]
+* [[ AWS CLI ]]
+* [[ AWS Vault ]]
+* [[ Cyberduck ]]
+* [[ Docker Desktop ]]
+* [[ FUSE ]]
+* [[ GNU CLI Tools ]]
+* [[ OSQuery ]]
+* [[ VS Code ]]
 
 [Alfred]: https://www.alfredapp.com
 [Launchbar]: https://www.obdev.at/products/launchbar/

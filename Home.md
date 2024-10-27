@@ -42,10 +42,11 @@ Hello world!
 
 ## Languages
 
+1. [[ JavaScript/TypeScript ]]
 1. [[ Ruby ]]
 1. [[ Python ]]
 1. [[ Go ]]
-1. [[ JavaScript/TypeScript ]]
+1. [[ Rust ]]
 1. [[ PHP ]]
 1. [[ Swift ]]
 1. [[ .NET ]]

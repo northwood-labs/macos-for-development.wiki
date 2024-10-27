@@ -1,0 +1,1 @@
+This guide is intended to go over the fundamentals of preparing your Mac for developing software.

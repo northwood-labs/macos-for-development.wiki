@@ -39,7 +39,7 @@ yarn install
 
 #### [pnpm]
 
-The `pnpm]` package manager talks to the [npmjs.com] package registry by default. It is faster and more efficient than both `npm` and `yarn`, but may not be compatible with all packages in the [npmjs.com] package registry. It also uses less disk space for dependencies.
+The `pnpm` package manager talks to the [npmjs.com] package registry by default. It is faster and more efficient than both `npm` and `yarn`, but may not be compatible with all packages in the [npmjs.com] package registry. It also uses less disk space for dependencies.
 
 ```bash
 corepack use pnpm@latest

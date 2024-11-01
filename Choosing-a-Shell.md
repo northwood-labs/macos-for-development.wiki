@@ -10,7 +10,15 @@ Any shell script that begins with `#!/bin/bash` is executed with this version of
 
 ## Bash 5
 
-**Bash** can be upgraded to a modern version by installing from [[ Homebrew ]].
+**Bash** can be upgraded to a modern version by installing from [[ Homebrew | Installing Homebrew ]]. This is a version of Bash that is licensed as GPL 3.0. Apple cannot agree to this license, but **you** can. A more complete tutorial can be found at [Configuring modern Bash as the default shell for macOS](https://github.com/skyzyx/bash-mac).
+
+```bash
+brew install bash
+sudo bash -c "echo $(brew --prefix bash)/bin/bash >> /etc/shells"
+chsh -s $(brew --prefix bash)/bin/bash
+```
+
+You can use this modern Bash by defining `#!/usr/bin/env bash` at the top of a shell script.
 
 ## Others
 

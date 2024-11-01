@@ -15,6 +15,31 @@ The following command will install the complete [Docker Desktop](https://docker.
 brew install --cask docker
 ```
 
+### Recommended settings
+
+Settings not listed here, set them however you want.
+
+| Settings Tab         | Setting                                                          | Value                      |
+|----------------------|------------------------------------------------------------------|----------------------------|
+| General              | Use containerd for pulling and storing images                    | ✓                          |
+|                      | Use Virtualization framework                                     | ✓                          |
+|                      | Choose file sharing implementation for your containers           | VirtioFS                   |
+|                      | Use Rosetta for x86_64/amd64 emulation on Apple Silicon          | ✓                          |
+| Resources → Advanced | Enable Resource Saver                                            | ✓                          |
+| Software updates     | Automatically check for updates                                  | ✓                          |
+|                      | Always download updates                                          | ✓                          |
+| Extensions           | Enable Docker Extensions                                         | ✓                          |
+|                      | Allow only extensions distributed through the Docker Marketplace | ✓                          |
+| Advanced             | Choose how to configure the installation of Docker's CLI tools   | System (requires password) |
+|                      | Allow the default Docker socket to be used (requires password)   | ✓                          |
+
 ## Alternatives
 
-If you don't want to use Docker Desktop, alternate approaches to running Docker (e.g., [Lima](https://lima-vm.io), [Colima](https://github.com/abiosoft/colima)) also include a very small Linux environment that binds to macOS resources, but they tend to be a little more heavyweight. Other solutions involve running a full Linux VM using tools like [Parallels Desktop](https://www.parallels.com), [VMWare Fusion](https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware+Fusion), [VirtualBox](https://www.virtualbox.org), or [UTM](https://mac.getutm.app) — possibly automated using tools like [Vagrant](https://www.vagrantup.com) (with [VMWare Provider](https://github.com/hashicorp/vagrant-vmware-desktop) if needed).
+If you don't want to use Docker Desktop, then you can run a Linux VM with Docker installed there.
+
+* [Colima](https://github.com/abiosoft/colima)
+* [Lima](https://lima-vm.io)
+* [Parallels Desktop](https://www.parallels.com) (can automate with [Vagrant](https://www.vagrantup.com))
+* [VMWare Fusion](https://support.broadcom.com/group/ecx/productdownloads?subfamily=VMware+Fusion) (can automate with [Vagrant](https://www.vagrantup.com) + [VMWare Provider](https://github.com/hashicorp/vagrant-vmware-desktop))
+* [VirtualBox](https://www.virtualbox.org) (can automate with [Vagrant](https://www.vagrantup.com))
+* [UTM](https://mac.getutm.app)

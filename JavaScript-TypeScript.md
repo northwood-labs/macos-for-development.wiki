@@ -15,7 +15,7 @@ brew install node
 Any of these approaches are valid.
 
 * [Node Version Manager](https://github.com/nvm-sh/nvm) (`nvm`)
-* Via Homebrew:
+* Via [[ Homebrew | Installing Homebrew ]]:
     ```bash
     brew search node | grep "node@" | sort --version-sort
     brew install node@{VERSION}

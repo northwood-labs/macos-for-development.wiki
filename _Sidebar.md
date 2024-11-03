@@ -1,6 +1,7 @@
 #### Fundamentals
 
 1. [[ Updating macOS ]]
+1. [[ Determining your shell ]]
 1. [[ Installing the Xcode CLI Tools ]]
 1. [[ Installing Homebrew ]]
 

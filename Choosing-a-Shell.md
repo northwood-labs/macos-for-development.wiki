@@ -12,6 +12,10 @@ See <https://apple.stackexchange.com/a/388623/8018> for details, but it's usuall
 
 Any shell script that begins with `#!/bin/bash` is executed with this version of Bash.
 
+### Profile
+
+See <https://scriptingosx.com/2017/04/about-bash_profile-and-bashrc-on-macos/> for details, but it's usually `~/.bash_profile`.
+
 ## Bash 5
 
 **Bash** can be upgraded to a modern version by installing from [[ Homebrew | Installing Homebrew ]]. This is a version of Bash that is licensed as GPL 3.0. Apple cannot agree to this license, but **you** can. A more complete tutorial can be found at [Configuring modern Bash as the default shell for macOS](https://github.com/skyzyx/bash-mac).
@@ -23,6 +27,10 @@ chsh -s $(brew --prefix bash)/bin/bash
 ```
 
 You can use this modern Bash by defining `#!/usr/bin/env bash` at the top of a shell script.
+
+### Profile
+
+See <https://scriptingosx.com/2017/04/about-bash_profile-and-bashrc-on-macos/> for details, but it's usually `~/.bash_profile`.
 
 ## Others
 

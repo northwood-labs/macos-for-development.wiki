@@ -34,6 +34,7 @@ Hello world!
 Every Mac-based developer should have these installed, full-stop. If you have an alternative setup, you should know how to translate instructions from the below list to whatever your custom setup is.
 
 1. [[ Updating macOS ]]
+1. [[ Determining your shell ]]
 1. [[ Installing the Xcode CLI Tools ]]
 1. [[ Installing Homebrew ]]
 

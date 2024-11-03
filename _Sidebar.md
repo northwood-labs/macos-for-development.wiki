@@ -32,3 +32,4 @@
 * [[ GNU CLI Tools ]]
 * [[ OSQuery ]]
 * [[ VS Code ]]
+* [[ Xcode ]]

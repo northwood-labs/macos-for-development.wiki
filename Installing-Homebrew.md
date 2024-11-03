@@ -9,9 +9,17 @@ It is analogous to package managers such as [yum], [dnf], [apt-get], or others i
 
 The [Homebrew website][homebrew] provides a pretty good explanation of how to install and how it generally works.
 
-```bash
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-```
+1. Install Homebrew.
+
+    ```bash
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+    ```
+
+1. Add the following environment variable definition to your shell's profile.
+
+    ```bash
+    export HOMEBREW_CASK_OPTS="--no-quarantine"
+    ```
 
 The [Homebrew Manual](https://docs.brew.sh) provides deeper technical details and information.
 

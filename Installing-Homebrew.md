@@ -15,7 +15,7 @@ The [Homebrew website][homebrew] provides a pretty good explanation of how to in
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
     ```
 
-1. Add the following environment variable definition to your shell's profile.
+1. Add the following environment variable definition to your [[ shell's profile | Choosing a Shell ]].
 
     ```bash
     export HOMEBREW_CASK_OPTS="--no-quarantine"

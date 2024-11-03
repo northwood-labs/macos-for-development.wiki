@@ -34,7 +34,9 @@ brew install --cask vscodium
 ## Thoughts on other editors/IDEs…
 
 > [!NOTE]
-> A big part of shipping better, more secure code is to prevent non-compliant code from being written and committed in the first place. With VS Code, we more easily integrate shared extensions and default project settings which use those extensions to help us find problems _as we're writing code_, then having linting and static analysis tools to help us catch problems before we commit that code.
+> A big part of shipping better, more secure code is to prevent non-compliant code from being written and committed in the first place.
+>
+> With VS Code, we more easily integrate shared extensions and default project settings which use those extensions to help us find problems _as we're writing code_, then having linting and static analysis tools to help us catch problems before we commit that code.
 >
 > With finite time and resources, we have to prioritize. And Northwood Labs has prioritized VS Code. Once Northwood Labs is a little bigger, we can open the doors more and provide better support for other editors/IDEs.
 

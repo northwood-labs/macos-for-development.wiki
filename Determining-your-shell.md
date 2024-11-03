@@ -15,6 +15,14 @@ echo $0
 | `ksh`             | [KornShell](http://kornshell.com)                       |
 | `csh` or `tcsh`   | [TCSH](https://www.tcsh.org)                            |
 
+And you can discover where this shell is running from with the following command:
+
+```bash
+which $(echo $0 | sed -E 's,[^a-z],,g')
+```
+
+### Other shells
+
 Other shells exist, but they're not pre-installed in macOS. You'd likely be fully-aware that you're running a different shell. In which case, this page is likely not for you.
 
 ## Where is my profile?

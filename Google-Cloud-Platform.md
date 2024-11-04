@@ -6,12 +6,17 @@
 
 The **[Google Cloud CLI]** is a set of command-line (CLI) tools for interacting with the Google cloud. They also provide a helpful [cheatsheet] as well as [tutorials] for getting started.
 
+## SDKs
+
+* [Go](https://cloud.google.com/go/docs/reference)
+* [Node.js](https://cloud.google.com/nodejs/docs/reference)
+* [Python](https://cloud.google.com/python/docs/reference)
+* [Others…](https://cloud.google.com/apis/docs/cloud-client-libraries)
+
 ## Terraform/OpenTofu
 
 * [Official documentation](https://cloud.google.com/docs/terraform)
 * [hashicorp/google](https://library.tf/providers/hashicorp/google/latest)
-
-### CLI integrations
 
 GCP has native Terraform integration. You can enable it in the CLI with:
 

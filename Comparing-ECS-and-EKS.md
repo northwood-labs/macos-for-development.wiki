@@ -153,16 +153,16 @@ Kubernetes is often described as being more flexible than Amazon ECS due to seve
 
 ### Summary of Kubernetes Flexibility Over ECS
 
-* Portability: Kubernetes can run on any infrastructure, while ECS is limited to AWS.
+* **Portability:** Kubernetes can run on any infrastructure, while ECS is limited to AWS.
 
-* Extensibility: Kubernetes allows deep customization with CRDs, custom schedulers, and custom controllers.
+* **Extensibility:** Kubernetes allows deep customization with CRDs, custom schedulers, and custom controllers.
 
-* Advanced Scheduling: Kubernetes supports complex scheduling features like affinity/anti-affinity and custom scheduling policies.
+* **Advanced Scheduling:** Kubernetes supports complex scheduling features like affinity/anti-affinity and custom scheduling policies.
 
-* Networking and Service Mesh: Kubernetes offers flexible networking and integrates easily with service meshes for microservices.
+* **Networking and Service Mesh:** Kubernetes offers flexible networking and integrates easily with service meshes for microservices.
 
-* Declarative Configuration: Kubernetes’ YAML-based declarative infrastructure makes configuration, versioning, and automation more robust than ECS.
+* **Declarative Configuration:** Kubernetes’ YAML-based declarative infrastructure makes configuration, versioning, and automation more robust than ECS.
 
-* Workload Flexibility: Kubernetes supports a wide variety of workloads (stateless, stateful, batch jobs), making it more versatile than ECS.
+* **Workload Flexibility:** Kubernetes supports a wide variety of workloads (stateless, stateful, batch jobs), making it more versatile than ECS.
 
 In conclusion, Kubernetes is ideal for users who need platform-agnostic, highly customizable, and extensible orchestration, whereas ECS is perfect for those deeply integrated into the AWS ecosystem and who prioritize simplicity and direct AWS service integration.

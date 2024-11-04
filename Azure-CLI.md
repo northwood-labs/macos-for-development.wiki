@@ -8,6 +8,8 @@ The **[Azure CLI]** is a set of command-line (CLI) tools for interacting with th
 
 ## Terraform/OpenTofu provider
 
+* [hashicorp/azurerm](https://library.tf/providers/hashicorp/azurerm/latest)
+
 [Azure]: https://learn.microsoft.com/en-us/training/azure/
 [Azure CLI]: https://learn.microsoft.com/en-us/cli/azure/
 [cheatsheet]: https://learn.microsoft.com/en-us/cli/azure/cheat-sheet-onboarding

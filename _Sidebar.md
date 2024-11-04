@@ -22,17 +22,21 @@
 * [[ .NET ]]
 * [[ Java ]]
 
+#### Clouds
+
+* [[ Cloud comparison ]]
+* [[ Amazon Web Services ]]
+* [[ Google Cloud Platform ]]
+* [[ Microsoft Azure ]]
+
 #### Other
 
 * [[ 1Password ]]
 * [[ Amazon Corretto ]]
-* [[ Amazon Web Services ]]
 * [[ Cyberduck ]]
 * [[ Docker Desktop ]]
 * [[ FUSE ]]
-* [[ Google Cloud Platform ]]
 * [[ GNU CLI Tools ]]
-* [[ Microsoft Azure ]]
 * [[ OSQuery ]]
 * [[ VS Code ]]
 * [[ Xcode ]]

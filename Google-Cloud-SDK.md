@@ -1,15 +1,26 @@
 ## Overview
 
-**[Microsoft Azure][Azure]** is a major cloud provider. Through their partnership with Open AI, they currently have the best-of-breed _Artificial Intelligence_ (AI) and _Machine Learning_ (ML) services.
+**[Google Cloud Platform][GCP] (GCP)** is a major cloud provider.
 
 ## CLI tools
 
-The **[Azure CLI]** is a set of command-line (CLI) tools for interacting with the Azure cloud. They also provide a helpful [cheatsheet] for getting started.
+The **[Google Cloud CLI]** is a set of command-line (CLI) tools for interacting with the Google cloud. They also provide a helpful [cheatsheet] as well as [tutorials] for getting started.
 
-## Terraform/OpenTofu provider
+## Terraform/OpenTofu
 
-* [hashicorp/azurerm](https://library.tf/providers/hashicorp/azurerm/latest)
+* [Official documentation](https://cloud.google.com/docs/terraform)
+* [hashicorp/google](https://library.tf/providers/hashicorp/google/latest)
 
-[Azure]: https://learn.microsoft.com/en-us/training/azure/
-[Azure CLI]: https://learn.microsoft.com/en-us/cli/azure/
-[cheatsheet]: https://learn.microsoft.com/en-us/cli/azure/cheat-sheet-onboarding
+### CLI integrations
+
+GCP has native Terraform integration. You can enable it in the CLI with:
+
+```bash
+gcloud components install config-connector --quiet
+gcloud components install terraform-tools --quiet
+```
+
+[GCP]: https://cloud.google.com/docs/
+[Google Cloud CLI]: https://cloud.google.com/sdk/docs
+[cheatsheet]: https://cloud.google.com/sdk/docs/cheatsheet
+[tutorials]: https://cloud.google.com/docs/get-started/

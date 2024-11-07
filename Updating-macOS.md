@@ -1,3 +1,6 @@
+> [!TIP]
+> **Initial setup:** 1. [[ Updating macOS ]] • 2. [[ Determining your shell ]] • 3. [[ Installing the Xcode CLI Tools ]] • 4. [[ Installing Homebrew ]]
+
 **macOS** is the name of the operating system which runs on Mac computers. Before it was called _macOS_, it was called **OS X** (2011–2016), and before that, it was called **Mac OS X** (2000–2011).
 
 The current release is **macOS 15 “Sequoia”**.

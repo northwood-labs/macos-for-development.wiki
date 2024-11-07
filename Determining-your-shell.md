@@ -1,3 +1,6 @@
+> [!TIP]
+> **Initial setup:** 1. [[ Updating macOS ]] • 2. [[ Determining your shell ]] • 3. [[ Installing the Xcode CLI Tools ]] • 4. [[ Installing Homebrew ]]
+
 Every time you open a terminal session, that terminal is started with a particular shell. Knowing which one you're using will help you understand how to configure it.
 
 ## Which shell?

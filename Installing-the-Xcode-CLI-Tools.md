@@ -1,3 +1,6 @@
+> [!TIP]
+> **Initial setup:** 1. [[ Updating macOS ]] • 2. [[ Determining your shell ]] • 3. [[ Installing the Xcode CLI Tools ]] • 4. [[ Installing Homebrew ]]
+
 **Xcode** is a development tool for building apps for Apple’s platforms. It tends to be an extremely large download.
 
 The **Xcode CLI Tools** are a _much smaller download_ and provides the core CLI tools that are leveraged for all other development on the Mac platform.

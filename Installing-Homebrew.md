@@ -1,3 +1,6 @@
+> [!TIP]
+> **Initial setup:** 1. [[ Updating macOS ]] • 2. [[ Determining your shell ]] • 3. [[ Installing the Xcode CLI Tools ]] • 4. [[ Installing Homebrew ]]
+
 **Homebrew** is a third-party package manager for macOS. It is used primarily for installing command line software, although it can also be used to install desktop applications. Alternate (and less commonly used) package managers for macOS include [MacPorts] and [Fink].
 
 > [!IMPORTANT]

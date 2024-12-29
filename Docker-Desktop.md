@@ -19,12 +19,12 @@ brew install --cask docker
 
 Settings not listed here, set them however you want.
 
+These are up-to-date as of `v4.37.1 (178610)`.
+
 | Settings Tab         | Setting                                                          | Value                      |
 |----------------------|------------------------------------------------------------------|----------------------------|
-| General              | Use containerd for pulling and storing images                    | ✓                          |
-|                      | Use Virtualization framework                                     | ✓                          |
-|                      | Choose file sharing implementation for your containers           | VirtioFS                   |
-|                      | Use Rosetta for x86_64/amd64 emulation on Apple Silicon          | ✓                          |
+| General              | Use `containerd` for pulling and storing images                  | ✓                          |
+|                      | Virtual Machine Options                                          | ✓ Use Docker VMM (beta)    |
 | Resources → Advanced | Enable Resource Saver                                            | ✓                          |
 | Software updates     | Automatically check for updates                                  | ✓                          |
 |                      | Always download updates                                          | ✓                          |
@@ -35,7 +35,7 @@ Settings not listed here, set them however you want.
 
 ## Alternatives
 
-If you don't want to use Docker Desktop, then you can run a Linux VM with Docker installed there.
+If you don't want to use Docker Desktop, then you can run a Linux VM with Docker installed there. **However**, most documentation will continue to only document for _Docker Desktop_. You must be able to transpose those instructions for your alternate setup.
 
 * [Colima](https://github.com/abiosoft/colima)
 * [Lima](https://lima-vm.io)

@@ -15,7 +15,7 @@ The following command will install the complete [Docker Desktop](https://docker.
 brew install --cask docker
 ```
 
-### Recommended settings
+## Recommended settings
 
 Settings not listed here, set them however you want.
 

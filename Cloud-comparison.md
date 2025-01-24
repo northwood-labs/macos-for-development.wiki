@@ -1,3 +1,5 @@
+This content was primarily generated using **ChatGPT**, so I cannot claim authorship. However, it is helping me understand how to adapt my existing AWS knowledge to similar concepts across cloud providers.
+
 ## Definitions
 
 | Acronym | Meaning                       |

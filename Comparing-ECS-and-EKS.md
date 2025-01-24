@@ -1,3 +1,6 @@
+> [!NOTE]
+> This content was primarily generated using **ChatGPT**, so I cannot claim authorship. However, it is helping me understand how to adapt my existing Docker and Amazon ECS knowledge to similar concepts in Kubernetes.
+
 **Amazon Elastic Container Service (ECS)** and **Kubernetes** are both container orchestration platforms, but they differ in key aspects of naming conventions and functionalities. Below is a breakdown of how specific components in ECS map to Kubernetes in terms of concepts and functionality.
 
 ## Cluster Management
